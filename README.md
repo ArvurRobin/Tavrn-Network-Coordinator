@@ -1,7 +1,7 @@
 # Tavrn-Network-Coordinator
 
 Tavrn is a self-hosted, decentralized, open-source chat platform. A Network Coordinator connects
-[Tavrn Servers](https://github.com/ArvurRobin/Tavrn-Server) into a Network, so that their users can write to and call
+[Tavrn Nodes](https://github.com/ArvurRobin/Tavrn-Node) into a Network, so that their users can write to and call
 each other. It is optional, stores no user accounts and cannot read messages.
 
 **Status:** just started. The program builds and starts, but has no features yet.
